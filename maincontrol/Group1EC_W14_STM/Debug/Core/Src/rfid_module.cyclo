@@ -1,0 +1,10 @@
+../Core/Src/rfid_module.c:58:13:writeRc522Reg	1
+../Core/Src/rfid_module.c:76:16:readRc522Reg	1
+../Core/Src/rfid_module.c:94:13:clearRc522Interrupts	1
+../Core/Src/rfid_module.c:106:13:enableRc522IrqOutput	1
+../Core/Src/rfid_module.c:118:6:initRfid	1
+../Core/Src/rfid_module.c:138:6:enableRfidMode	1
+../Core/Src/rfid_module.c:151:6:disableRfidMode	1
+../Core/Src/rfid_module.c:164:6:rfidExtiHandler	3
+../Core/Src/rfid_module.c:181:8:rfidProcessTask	8
+../Core/Src/rfid_module.c:263:8:checkRfidHealth	3

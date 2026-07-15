@@ -1,0 +1,4 @@
+../Core/Src/oled_module.c:27:6:runOledTest	1
+../Core/Src/oled_module.c:47:6:displayAccessStatus	2
+../Core/Src/oled_module.c:69:6:displaySystemAlert	3
+../Core/Src/oled_module.c:89:6:updateOledSystemState	7

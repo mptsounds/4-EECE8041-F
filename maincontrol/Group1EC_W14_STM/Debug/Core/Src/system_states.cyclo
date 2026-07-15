@@ -1,0 +1,16 @@
+../Core/Src/system_states.c:61:19:getCurrentState	1
+../Core/Src/system_states.c:71:8:setCurrentState	3
+../Core/Src/system_states.c:105:9:getRoomOccupancy	1
+../Core/Src/system_states.c:115:8:incrementOccupancy	2
+../Core/Src/system_states.c:129:8:decrementOccupancy	2
+../Core/Src/system_states.c:143:9:getInvalidTapCount	1
+../Core/Src/system_states.c:153:8:incrementInvalidTapCount	1
+../Core/Src/system_states.c:165:8:resetInvalidTapCount	1
+../Core/Src/system_states.c:176:10:getCautionStartTimeMs	1
+../Core/Src/system_states.c:186:8:setCautionStartTimeMs	1
+../Core/Src/system_states.c:198:8:checkCardAuthorization	6
+../Core/Src/system_states.c:222:15:handleSecurityAlertOverride	5
+../Core/Src/system_states.c:264:6:processStateTimers	7
+../Core/Src/system_states.c:300:8:handleAccessGranted	9
+../Core/Src/system_states.c:361:6:handleAccessDenied	4
+../Core/Src/system_states.c:383:6:handleMotionAlert	2

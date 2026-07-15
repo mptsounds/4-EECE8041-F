@@ -1,0 +1,4 @@
+../Core/Src/oled_module.c:27:6:runOledTest	24	static
+../Core/Src/oled_module.c:47:6:displayAccessStatus	24	static
+../Core/Src/oled_module.c:69:6:displaySystemAlert	32	static
+../Core/Src/oled_module.c:89:6:updateOledSystemState	16	static

@@ -1,0 +1,9 @@
+../Core/Src/esp_module.c:43:6:initEspInterrupt	8	static
+../Core/Src/esp_module.c:54:6:triggerCameraRecording	48	static
+../Core/Src/esp_module.c:79:6:espUartRxHandler	16	static
+../Core/Src/esp_module.c:104:8:runEspTask	16	static
+../Core/Src/esp_module.c:167:6:pingEspHealth	16	static
+../Core/Src/esp_module.c:179:6:pingEspError	16	static
+../Core/Src/esp_module.c:191:6:pingEspAlert	16	static
+../Core/Src/esp_module.c:203:6:pingEspCautioned	16	static
+../Core/Src/esp_module.c:215:6:pingEspOk	16	static

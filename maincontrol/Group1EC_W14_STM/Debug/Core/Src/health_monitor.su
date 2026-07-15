@@ -1,0 +1,4 @@
+../Core/Src/health_monitor.c:42:8:checkMotionHealth	16	static
+../Core/Src/health_monitor.c:70:8:checkEspHealth	16	static
+../Core/Src/health_monitor.c:106:6:HAL_TIM_PeriodElapsedCallback	16	static
+../Core/Src/health_monitor.c:120:8:processHealthChecks	16	static

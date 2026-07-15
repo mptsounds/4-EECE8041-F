@@ -1,0 +1,12 @@
+../Core/Src/rc522.c:28:13:CS_LOW	16	static
+../Core/Src/rc522.c:29:13:CS_HIGH	16	static
+../Core/Src/rc522.c:31:13:RC522_WriteReg	24	static
+../Core/Src/rc522.c:41:16:RC522_ReadReg	32	static
+../Core/Src/rc522.c:54:13:RC522_SetBitMask	24	static
+../Core/Src/rc522.c:60:13:RC522_ClearBitMask	24	static
+../Core/Src/rc522.c:66:13:RC522_Reset	16	static
+../Core/Src/rc522.c:79:13:RC522_AntennaOn	24	static
+../Core/Src/rc522.c:87:16:RC522_Transceive	48	static
+../Core/Src/rc522.c:133:6:RC522_Init	16	static
+../Core/Src/rc522.c:151:9:RC522_IsCardPresent	48	static
+../Core/Src/rc522.c:164:9:RC522_ReadUID	56	static

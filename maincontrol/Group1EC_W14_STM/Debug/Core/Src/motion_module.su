@@ -1,0 +1,4 @@
+../Core/Src/motion_module.c:58:6:initMotionInterrupt	8	static
+../Core/Src/motion_module.c:72:6:motionUartRxHandler	16	static
+../Core/Src/motion_module.c:104:10:calculateMotionDelta	16	static
+../Core/Src/motion_module.c:130:8:runMotionTask	16	static
