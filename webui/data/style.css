@@ -1,0 +1,54 @@
+/* This file handles the styling of the button interface for the ESP8266 web page. */
+
+/* --- General Body & Layout --- */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  margin-top: 40px;
+  background-color: #f4f7f6;
+}
+
+/* --- Button Styling --- */
+button {
+  font-size: 20px;
+  padding: 15px 30px;
+  cursor: pointer;
+  border: none;
+  border-radius: 50px; /* Rounded pill look */
+  color: white;
+  transition: 0.3s; /* Smooth transition when colors change */
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Subtle shadow for depth */
+}
+
+/* Button States (Toggled dynamically in script.js) */
+.btn-default { background-color: #2ecc71; } /* Green: Ready to record */
+.btn-requested { background-color: #3498db; cursor: not-allowed; } /* Blue: Processing request. Show user they can't rapid-click */
+.btn-error { background-color: #e74c3c; } /* Red: Connection or hardware failure */
+
+/* --- Typography & Text --- */
+#statusMsg {
+  margin-top: 20px;
+  font-size: 16px;
+  color: #555;
+  padding: 10px;
+}
+
+/* --- Photo Display Section --- */
+#photoContainer {
+  margin-top: 20px;
+  animation: fadeIn 0.8s ease-in; /* Triggers the fade-in animation below */
+}
+
+#intruderPhoto {
+  max-width: 90%; /* Ensures the image scales down on mobile phone screens */
+  height: auto;
+  border: 8px solid white; /* Creates a Polaroid-style border for styling */
+  border-radius: 4px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15); /* Deep shadow to separate image from background */
+}
+
+/* --- Animations - smooth transition effect --- */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

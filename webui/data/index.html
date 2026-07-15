@@ -1,0 +1,31 @@
+<!-- This is the main HTML file for the ESP8266 button interface. 
+ It displays the main text & boxes without styling-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EmbedGuard Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h2>EmbedGuard Dashboard</h2>
+  <h3 id="sysStateMsg" style="color: #e74c3c;">System Status: Checking...</h3>
+  <h3>Click "Record" to manually test the camera.</h3>
+
+  <button id="recordBtn" class="btn-default">Record</button>
+  
+  <p id="statusMsg">Dashboard Initializing...</p> 
+  
+  <p id="auditLog" style="font-size: 12px; color: #7f8c8d; margin-top: -10px;"></p>
+
+  <div id="photoContainer" style="display:none;">
+    <hr>
+    <h3>Latest Intruder Photo</h3>
+    <img id="intruderPhoto" src="" alt="Intruder Face">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
