@@ -1,0 +1,49 @@
+# ------------------------------------------------------------
+# Project Name : EmbedGuard (Building Security System)
+# Module Name  : Camera Server Auto-Start Service
+# Student Name : Rojan Joy
+# Student ID   : 9053171
+#
+# Description:
+# This service automatically starts the camera server
+# when Raspberry Pi boots.
+# ------------------------------------------------------------
+
+[Unit]
+# Name of the service
+Description=EmbedGuard Camera Server
+
+# Start only after network is ready
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+# Run service as this user
+User=rjoy3171
+
+# Folder where the Python file is located
+WorkingDirectory=/home/rjoy3171/cam_server
+
+# Command to start the camera server
+ExecStart=/home/rjoy3171/cam_server/venv/bin/python /home/rjoy3171/cam_server/cam_server.py
+
+# Restart if service stops
+Restart=always
+
+# Wait 5 seconds before restart
+RestartSec=5
+
+# Send output to journal logs
+StandardOutput=journal
+StandardError=journal
+
+# Show Python print output immediately
+Environment=PYTHONUNBUFFERED=1
+
+# Display settings for GUI access if needed later
+Environment=DISPLAY=:0
+Environment=XAUTHORITY=/home/rjoy3171/.Xauthority
+
+[Install]
+# Start during normal boot
+WantedBy=multi-user.target
