@@ -170,7 +170,7 @@ For this first phase, some elements have been simplified to speed up the develop
 ### Contributors
 
 * **Monica Tong** – Systems Architecture & Integration, Main Control Unit (System States, Health Check), Communication & UI Unit (ESP8266 Server, Web UI, OLED), Unit Testing.
-* **Rojan Joy** – Hardware Architecture & Schematics, Main Control Unit (ESP8266 Integration), Computer Vision Unit (Raspbery Pi Server, ESP8266 Integration).
+* **Rojan Joy** – Electronics Hardware Architecture & Schematics, Main Control Unit (ESP8266 Integration), Computer Vision Unit (Raspbery Pi Server, ESP8266 Integration).
 * **Kiruthika Arumugam** – Human Detection Unit.
 * **Akash Malaviya** – Access Control Unit.
 
